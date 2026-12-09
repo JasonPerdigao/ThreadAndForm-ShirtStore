@@ -1,0 +1,5 @@
+CREATE TABLE SS_Customer (
+    Customer_ID INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    Customer_First_Name VARCHAR(20) NOT NULL,
+    Customer_Last_Name VARCHAR(20) NOT NULL
+);
